@@ -1,0 +1,487 @@
+[
+  {
+    "name": "DevStream",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "homepage_url": "https://www.devstream.io/",
+    "repo_url": "https://github.com/devstream-io/devstream",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "devstream",
+      "accepted": "2022-06-17",
+      "dev_stats_url": "https://devstream.devstats.cncf.io/",
+      "blog_url": "https://blog.devstream.io/",
+      "slack_url": "https://cloud-native.slack.com/messages/devstream",
+      "clomonitor_name": "devstream"
+    }
+  },
+  {
+    "name": "KubeDL",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "homepage_url": "https://kubedl.io",
+    "repo_url": "https://github.com/kubedl-io/kubedl",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "kubedl",
+      "accepted": "2021-06-22",
+      "archived": "2025-03-25",
+      "annual_review_url": "https://github.com/cncf/toc/pull/993",
+      "annual_review_date": "2023-01-12",
+      "dev_stats_url": "https://kubedl.devstats.cncf.io/",
+      "artwork_url": "https://github.com/cncf/artwork/blob/master/examples/sandbox.md#kubedl-logos",
+      "slack_url": "https://cloud-native.slack.com/archives/C027KH1Q71A",
+      "clomonitor_name": "kubedl"
+    }
+  },
+  {
+    "name": "SuperEdge",
+    "category": "Provisioning",
+    "subcategory": "Automation & Configuration",
+    "homepage_url": "https://superedge.io/",
+    "repo_url": "https://github.com/superedge/superedge",
+    "description": "An edge-native container management system for edge computing",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "superedge",
+      "accepted": "2021-09-14",
+      "archived": "2025-03-25",
+      "dev_stats_url": "https://superedge.devstats.cncf.io",
+      "blog_url": "https://superedge.io/blog/",
+      "artwork_url": "https://github.com/cncf/artwork/blob/master/examples/sandbox.md#superedge-logos",
+      "slack_url": "https://superedge-workspace.slack.com/",
+      "chat_channel": "#superedge-community",
+      "clomonitor_name": "superedge"
+    }
+  },
+  {
+    "name": "Curiefense",
+    "category": "Provisioning",
+    "subcategory": "Security & Compliance",
+    "homepage_url": "https://www.curiefense.io/",
+    "repo_url": "",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "curiefense",
+      "accepted": "2021-01-26",
+      "archived": "2024-06-28",
+      "annual_review_url": "https://github.com/cncf/toc/pull/806",
+      "annual_review_date": "2022-03-16",
+      "dev_stats_url": "https://curiefense.devstats.cncf.io/",
+      "artwork_url": "https://github.com/cncf/artwork/tree/master/projects/curiefense",
+      "blog_url": "https://www.curiefense.io/blog"
+    }
+  },
+  {
+    "name": "Teller",
+    "category": "Provisioning",
+    "subcategory": "Key Management",
+    "homepage_url": "https://tlr.dev",
+    "repo_url": "https://github.com/tellerops/teller",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "teller",
+      "accepted": "2022-04-26",
+      "mailing_list_url": "https://github.com/tellerops/teller/discussions",
+      "clomonitor_name": "teller"
+    }
+  },
+  {
+    "name": "Curve",
+    "category": "Runtime",
+    "subcategory": "Cloud Native Storage",
+    "homepage_url": "http://www.opencurve.io/",
+    "repo_url": "https://github.com/opencurve/curve",
+    "description": "Curve is a distributed storage system designed and developed independently by NetEase,  featured with high performance, high availability, high reliability and well expansibility,  and it can serve as the basis for storage systems designed for different scenario.",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "curve",
+      "accepted": "2022-06-17",
+      "archived": "2024-10-26",
+      "clomonitor_name": "curve"
+    }
+  },
+  {
+    "name": "Krustlet",
+    "category": "Runtime",
+    "subcategory": "Container Runtime",
+    "homepage_url": "https://krustlet.dev",
+    "repo_url": "https://github.com/krustlet/krustlet",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "krustlet",
+      "accepted": "2021-07-13",
+      "archived": "2024-09-30"
+    }
+  },
+  {
+    "name": "rkt",
+    "category": "Runtime",
+    "subcategory": "Container Runtime",
+    "homepage_url": "https://github.com/rkt/rkt",
+    "repo_url": "https://github.com/rkt/rkt",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "rkt",
+      "accepted": "2017-03-29",
+      "archived": "2019-08-16",
+      "artwork_url": "https://github.com/cncf/artwork/blob/master/examples/archived.md#rkt-logos",
+      "stack_overflow_url": "https://stackoverflow.com/questions/tagged/rkt",
+      "mailing_list_url": "https://groups.google.com/forum/?hl=en#!forum/rkt-dev",
+      "youtube_url": "https://www.youtube.com/watch?v=XV6502odGd0&list=PLlh6TqkU8kg-5_WY2VVoRxnh-dFtB0ssp"
+    }
+  },
+  {
+    "name": "CNI-Genie",
+    "category": "Runtime",
+    "subcategory": "Cloud Native Network",
+    "homepage_url": "https://cnigenie.netlify.app",
+    "repo_url": "https://github.com/cni-genie/CNI-Genie",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "cni-genie",
+      "accepted": "2020-06-25",
+      "annual_review_url": "https://github.com/cncf/toc/pull/863",
+      "annual_review_date": "2022-06-21",
+      "dev_stats_url": "https://cnigenie.devstats.cncf.io/",
+      "clomonitor_name": "cni-genie"
+    }
+  },
+  {
+    "name": "FabEdge",
+    "category": "Runtime",
+    "subcategory": "Cloud Native Network",
+    "homepage_url": "https://github.com/FabEdge/",
+    "repo_url": "https://github.com/FabEdge/fabedge",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "fabedge",
+      "accepted": "2022-03-08",
+      "archived": "2024-11-05",
+      "annual_review_url": "https://github.com/cncf/toc/pull/1088",
+      "annual_review_date": "2023-06-19",
+      "dev_stats_url": "https://fabedge.devstats.cncf.io",
+      "artwork_url": "https://github.com/cncf/artwork/blob/master/examples/sandbox.md#fabedge-logos",
+      "clomonitor_name": "fabedge"
+    }
+  },
+  {
+    "name": "OpenELB",
+    "category": "Orchestration & Management",
+    "subcategory": "Service Proxy",
+    "homepage_url": "https://openelb.github.io",
+    "repo_url": "https://github.com/openelb/openelb",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "openelb",
+      "accepted": "2021-11-09",
+      "slack_url": "https://kubernetes.slack.com/messages/openelb",
+      "chat_channel": "#openelb",
+      "dev_stats_url": "https://openelb.devstats.cncf.io/",
+      "summary_personas": "Developers, Platform engineers",
+      "summary_tags": "OpenELB, LoadBalancer, Kubernetes",
+      "summary_use_case": "In cloud-based Kubernetes clusters, Services are usually exposed by using load balancers provided by cloud vendors. However, cloud-based load balancers are unavailable in bare-metal environments. OpenELB allows users to create LoadBalancer Services in bare-metal, edge, and virtualization environments for external access, and provides the same user experience as cloud-based load balancers.",
+      "summary_release_rate": "1 times per year (each quarter)",
+      "summary_integration": "Kubernetes, Docker, Helm, Prometheus, gobgp",
+      "clomonitor_name": "openelb",
+      "annual_review_url": "https://github.com/cncf/toc/pull/1071",
+      "annual_review_date": "2023-06-08"
+    }
+  },
+  {
+    "name": "Merbridge",
+    "category": "Orchestration & Management",
+    "subcategory": "Service Mesh",
+    "homepage_url": "https://merbridge.io/",
+    "repo_url": "https://github.com/merbridge/merbridge",
+    "description": "Use eBPF to speed up your Service Mesh like crossing an Einstein-Rosen Bridge.",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "merbridge",
+      "blog_url": "https://merbridge.io/blog/",
+      "accepted": "2022-12-14",
+      "dev_stats_url": "https://merbridge.devstats.cncf.io/",
+      "artwork_url": "https://github.com/cncf/artwork/tree/master/projects/merbridge",
+      "slack_url": "https://cloud-native.slack.com/messages/merbridge",
+      "clomonitor_name": "merbridge"
+    }
+  },
+  {
+    "name": "Open Service Mesh",
+    "category": "Orchestration & Management",
+    "subcategory": "Service Mesh",
+    "homepage_url": "https://openservicemesh.io/",
+    "repo_url": "https://github.com/openservicemesh/osm",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "OSM",
+      "accepted": "2020-09-08",
+      "archived": "2023-06-30",
+      "annual_review_url": "https://github.com/cncf/toc/pull/742",
+      "annual_review_date": "2021-11-08",
+      "artwork_url": "https://github.com/cncf/artwork/blob/master/examples/sandbox.md#open-service-mesh-logos",
+      "blog_url": "https://openservicemesh.io/blog/",
+      "mailing_list_url": "https://groups.google.com/g/openservicemesh",
+      "slack_url": "https://cloud-native.slack.com/messages/openservicemesh"
+    }
+  },
+  {
+    "name": "Service Mesh Interface (SMI)",
+    "category": "Orchestration & Management",
+    "subcategory": "Service Mesh",
+    "homepage_url": "https://smi-spec.io",
+    "repo_url": "https://github.com/servicemeshinterface/smi-spec",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "smi",
+      "accepted": "2020-03-19",
+      "archived": "2023-09-25",
+      "annual_review_url": "https://github.com/cncf/toc/pull/833",
+      "annual_review_date": "2022-05-04"
+    }
+  },
+  {
+    "name": "Service Mesh Performance",
+    "category": "Orchestration & Management",
+    "subcategory": "Service Mesh",
+    "homepage_url": "https://smp-spec.io/",
+    "repo_url": "https://github.com/service-mesh-performance/service-mesh-performance",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "service-mesh-performance",
+      "accepted": "2021-06-22",
+      "archived": "2025-09-16",
+      "dev_stats_url": "https://servicemeshperformance.devstats.cncf.io/",
+      "artwork_url": "https://github.com/cncf/artwork/blob/master/examples/sandbox.md#service-mesh-performance-logos",
+      "slack_url": "https://cloud-native.slack.com/messages/service-mesh-performance",
+      "mailing_list_url": "https://groups.google.com/a/smp-spec.io/g/community",
+      "clomonitor_name": "smp"
+    }
+  },
+  {
+    "name": "Pravega",
+    "category": "App Definition and Development",
+    "subcategory": "Streaming & Messaging",
+    "homepage_url": "https://cncf.pravega.io",
+    "repo_url": "https://github.com/pravega/pravega",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "pravega",
+      "accepted": "2020-11-10",
+      "archived": "2025-09-23",
+      "annual_review_url": "https://github.com/cncf/toc/pull/775",
+      "annual_review_date": "2022-01-15",
+      "dev_stats_url": "https://pravega.devstats.cncf.io/",
+      "artwork_url": "https://github.com/cncf/artwork/blob/master/examples/sandbox.md#pravega-logos",
+      "blog_url": "https://blog.pravega.io/",
+      "slack_url": "https://pravega-io.slack.com/",
+      "youtube_url": "https://www.youtube.com/channel/UCiEkLCWdnjSpub76ZEZcdqw",
+      "clomonitor_name": "pravega"
+    }
+  },
+  {
+    "name": "Krator",
+    "category": "App Definition and Development",
+    "subcategory": "Application Definition & Image Build",
+    "homepage_url": "https://docs.rs/crate/krator/latest",
+    "repo_url": "https://github.com/krator-rs/krator",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "krator",
+      "accepted": "2021-07-13",
+      "archived": "2024-01-31",
+      "dev_stats_url": "https://krator.devstats.cncf.io/",
+      "slack_url": "https://kubernetes.slack.com/messages/krator"
+    }
+  },
+  {
+    "name": "Nocalhost",
+    "category": "App Definition and Development",
+    "subcategory": "Application Definition & Image Build",
+    "homepage_url": "https://nocalhost.dev",
+    "repo_url": "https://github.com/nocalhost/nocalhost",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "nocalhost",
+      "accepted": "2021-11-16",
+      "archived": "2025-03-25",
+      "dev_stats_url": "https://nocalhost.devstats.cncf.io/",
+      "artwork_url": "https://github.com/cncf/artwork/tree/master/projects/nocalhost",
+      "blog_url": "https://nocalhost.dev/blog",
+      "mailing_list_url": "https://groups.google.com/g/nocalhost",
+      "slack_url": "https://cloud-native.slack.com/archives/C02NLKZCJ5D",
+      "youtube_url": "https://www.youtube.com/channel/UC2QC6HvFG8zOtFRvvMzcAUw",
+      "clomonitor_name": "nocalhost"
+    }
+  },
+  {
+    "name": "sealer",
+    "category": "App Definition and Development",
+    "subcategory": "Application Definition & Image Build",
+    "homepage_url": "http://sealer.cool/",
+    "repo_url": "https://github.com/sealerio/sealer",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "sealer",
+      "accepted": "2022-04-26",
+      "annual_review_url": "https://github.com/cncf/toc/pull/1041",
+      "annual_review_date": "2023-04-26",
+      "dev_stats_url": "https://sealer.devstats.cncf.io/",
+      "slack_url": "https://kubernetes.slack.com/messages/sealer",
+      "clomonitor_name": "sealer"
+    }
+  },
+  {
+    "name": "Brigade",
+    "category": "App Definition and Development",
+    "subcategory": "Continuous Integration & Delivery",
+    "homepage_url": "https://brigade.sh/",
+    "repo_url": "https://github.com/brigadecore/brigade",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "brigade",
+      "accepted": "2019-03-18",
+      "archived": "2022-10-19",
+      "artwork_url": "https://github.com/cncf/artwork/blob/master/examples/sandbox.md#brigade-logos",
+      "slack_url": "https://kubernetes.slack.com/messages/C87MF1RFD"
+    }
+  },
+  {
+    "name": "Keptn",
+    "category": "App Definition and Development",
+    "subcategory": "Continuous Integration & Delivery",
+    "homepage_url": "https://www.keptn.sh",
+    "repo_url": "https://github.com/keptn/lifecycle-toolkit",
+    "description": "Cloud-native application life-cycle orchestration. Keptn automates your SLO-driven multi-stage delivery and operations & remediation of your applications.",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "keptn",
+      "accepted": "2020-06-25",
+      "incubating": "2022-07-13",
+      "archived": "2025-09-03",
+      "dev_stats_url": "https://keptn.devstats.cncf.io/",
+      "artwork_url": "https://github.com/cncf/artwork/blob/master/examples/incubating.md#keptn-logos",
+      "youtube_url": "https://www.youtube.com/channel/UCHMn9HyAMeb81bRlaOuZyuQ",
+      "slack_url": "https://cloud-native.slack.com/messages/keptn/",
+      "clomonitor_name": "keptn",
+      "summary_personas": "SREs, DevOps & Platform Engineers, Architects, Developers",
+      "summary_tags": "Application, Container, Microservices, Security, GitOps, Kubernetes, Helm, Observability, CI/CD, SLI, SLO, SLA, Observability",
+      "summary_use_case": "Keptn supports teams that build their next generation platform on Kubernetes by solving the following 3 major challenges:\n1: Tame observability tool complexity: Keptn unifies access to ALL observability data through a single metrics server\n2: Remove complex delivery pipeline logic: Keptn provides deployment lifecycle tasks natively in Kubernetes\n3: Root cause for deploy change impact: Keptn emits end-2-end telemetry data to understand and troubleshoot deployments",
+      "summary_business_use_case": "Engineering teams want to have flexibility and choose the best tool for their needs, creating complex pipelines that are hard to control and maintain. Using Keptn, teams can focus on the application code and forget about Deployment complexity and tool integration. Similarly, SREs can enforce their SLOs/SLAs at the application and microservice levels.",
+      "summary_integrations": "Any containerized application, OpenTelemetry, Prometheus"
+    }
+  },
+  {
+    "name": "Fonio",
+    "category": "Observability and Analysis",
+    "subcategory": "Observability",
+    "homepage_url": "https://ingraind.org/",
+    "repo_url": "https://github.com/foniod/foniod",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "ingraind",
+      "accepted": "2021-03-30",
+      "archived": "2024-01-31"
+    }
+  },
+  {
+    "name": "OpenMetrics",
+    "category": "Observability and Analysis",
+    "subcategory": "Observability",
+    "homepage_url": "https://openmetrics.io/",
+    "repo_url": "https://github.com/OpenObservability/OpenMetrics",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "openmetrics",
+      "accepted": "2018-08-10",
+      "incubating": "2022-02-03",
+      "archived": "2024-07-02",
+      "dev_stats_url": "https://openmetrics.devstats.cncf.io/",
+      "artwork_url": "https://github.com/cncf/artwork/blob/master/examples/sandbox.md#openmetrics-logos",
+      "slack_url": "https://cloud-native.slack.com/messages/openmetrics",
+      "specification": true
+    }
+  },
+  {
+    "name": "OpenTracing",
+    "category": "Observability and Analysis",
+    "subcategory": "Observability",
+    "homepage_url": "https://opentracing.io/",
+    "repo_url": "https://github.com/opentracing/opentracing-go",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "opentracing",
+      "accepted": "2016-10-11",
+      "incubating": "2016-10-11",
+      "archived": "2021-08-20",
+      "artwork_url": "https://github.com/cncf/artwork/blob/master/examples/incubating.md#opentracing-logos",
+      "stack_overflow_url": "https://stackoverflow.com/questions/tagged/opentracing",
+      "blog_url": "https://medium.com/opentracing",
+      "mailing_list_url": "https://groups.google.com/forum/#!forum/opentracing",
+      "gitter_url": "https://gitter.im/opentracing/public",
+      "specification": true
+    }
+  },
+  {
+    "name": "Skooner",
+    "category": "Observability and Analysis",
+    "subcategory": "Observability",
+    "homepage_url": "https://skooner.io/",
+    "repo_url": "https://github.com/skooner-k8s/skooner",
+    "description": "",
+    "crunchbase": "https://www.crunchbase.com/organization/cloud-native-computing-foundation",
+    "project": "archived",
+    "extra": {
+      "lfx_slug": "k8dash",
+      "accepted": "2021-01-26",
+      "archived": "2024-10-24",
+      "annual_review_url": "https://github.com/cncf/toc/pull/850",
+      "annual_review_date": "2022-06-10",
+      "clomonitor_name": "skooner"
+    }
+  }
+]
